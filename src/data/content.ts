@@ -1,5 +1,5 @@
 export const pillars = [
-  { title: 'Founder-led, enterprise-grade', text: 'You work directly with someone who has 15+ years delivering for VMware, Wipro, ITC and Quest Global, not with a junior account executive.' },
+  { title: 'Founder-led, enterprise-grade', text: 'You work directly with someone who has 15+ years delivering digital programs for global technology, IT and consumer brands, not with a junior account executive.' },
   { title: 'Measured from day one', text: 'Tracking goes in before you spend a rupee. Every client gets a live dashboard of leads and cost per lead.' },
   { title: 'Found on Google and in AI answers', text: 'SEO plus AEO, GEO and AIO, built into every website and plan.' },
   { title: 'One partner, the whole journey', text: 'Get found, convert, track and retain in one plan, without juggling four freelancers.' },
@@ -23,25 +23,25 @@ export const steps = [
 
 export const work = [
   {
-    client: 'VMware at MWC Barcelona',
+    client: 'Global tech brand at MWC Barcelona',
     type: 'Event web experience',
     result: '10,000+ audience interactions',
     text: 'Event web experience at Mobile World Congress, delivered with zero technical issues.',
   },
   {
-    client: 'Quest Global',
+    client: 'Global engineering services company',
     type: 'Website revamp and upkeep',
     result: '40% faster page loads',
     text: 'Website revamp and ongoing upkeep, with a 35% higher SEO authority score.',
   },
   {
-    client: 'ITC',
+    client: 'Leading Indian consumer conglomerate',
     type: 'Digital community',
     result: 'End-to-end program',
     text: 'Strategy and execution of a digital transformation and community-building program.',
   },
   {
-    client: 'Wipro Talent Acquisition',
+    client: 'Top Indian IT company, talent acquisition',
     type: 'Social media program',
     result: '20 to 25 posts a month',
     text: 'Facebook and Instagram program, including animated and video content.',
@@ -63,7 +63,7 @@ export const work = [
 export const homeFaqs = [
   {
     q: 'What does Nextmarg do?',
-    a: 'Nextmarg is a digital agency in Bengaluru. We build websites, get businesses found on Google and in AI answers (SEO, AEO, GEO and AIO), run performance marketing, and set up CRM, analytics and automation, with every lead tracked.',
+    a: 'Nextmarg is a digital agency in Bengaluru. We build websites and apps, get businesses found on Google and in AI answers (SEO, AEO, GEO and AIO), run performance marketing, and set up CRM, analytics and automation, with every lead tracked.',
   },
   {
     q: 'How much does a website cost?',

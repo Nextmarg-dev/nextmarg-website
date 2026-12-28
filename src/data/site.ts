@@ -6,10 +6,10 @@ export const site = {
   headline: 'Big-brand digital experience, sized for growing businesses.',
   subline: 'Measured on enquiries, not likes.',
   description:
-    'Nextmarg is a founder-led digital agency in Bengaluru. Websites, SEO and AI search (AEO, GEO, AIO), performance marketing, CRM and analytics for growing businesses, with every lead tracked.',
+    'Nextmarg is a founder-led digital agency in Bengaluru. Websites, apps, SEO and AI search (AEO, GEO, AIO), performance marketing, CRM and analytics for growing businesses, with every lead tracked.',
   founder: 'Preetham Ram',
   founderBio:
-    'Digital program manager with 15+ years of experience delivering web, performance marketing, SEO and social media programs for global brands including VMware, Wipro, ITC and Quest Global.',
+    'Digital program manager with 15+ years of experience delivering web, performance marketing, SEO and social media programs for global technology, IT and consumer brands.',
   // Languages we can talk to clients in (schema contactPoint).
   languages: ['English', 'Kannada', 'Hindi'],
   email: 'hello@nextmarg.com',
