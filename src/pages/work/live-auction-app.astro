@@ -1,0 +1,188 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site, whatsappLinkFor } from '../../data/site';
+
+const path = '/work/live-auction-app';
+const title = 'Live player auction app for a cricket tournament';
+const description =
+  'Case study: a live player auction web app by Nextmarg. Projector screen, owner phones and organiser panel in sync: 48 players sold in 92 minutes on 100+ devices with zero errors.';
+const wa = whatsappLinkFor("Hi, I saw the live auction app case study. I'd like something similar for our tournament/event.");
+
+const stats = [
+  ['48', 'players auctioned'],
+  ['92 min', 'from first draw to final squads'],
+  ['100+', 'devices following live'],
+  ['0', 'errors or price disputes'],
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${site.url}${path}#article`,
+    headline: title,
+    description,
+    image: `${site.url}/work/auction/video-poster.jpg`,
+    datePublished: '2026-12-30',
+    inLanguage: 'en-IN',
+    mainEntityOfPage: `${site.url}${path}`,
+    publisher: { '@id': `${site.url}/#org` },
+    about: ['Web application development', 'Live auction software', 'Sports tournament management'],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: 'Live player auction app demo',
+    description: 'One-minute demo of the live auction app: draws, player stats, live bidding, owner phones, organiser panel and final squads.',
+    thumbnailUrl: `${site.url}/work/auction/video-poster.jpg`,
+    contentUrl: `${site.url}/work/auction/live-auction-demo.mp4`,
+    uploadDate: '2026-12-30',
+    duration: 'PT1M1S',
+  },
+];
+---
+
+<Base
+  title={title}
+  fullTitle="Live player auction app: case study | Nextmarg"
+  description={description}
+  crumbs={[{ name: 'Work', path: '/work' }]}
+  crumbName="Live auction app"
+  schema={schema}
+>
+  <section class="page-hero">
+    <div class="wrap" style="max-width:920px">
+      <span class="kicker">Case study · Web app</span>
+      <h1 class="display">{title}</h1>
+      <p class="lead">
+        A projector screen, owner phones and an organiser panel that stay in sync, so every bid, purse and squad is right the moment it
+        changes. <strong>48 players sold in 92 minutes, followed live on 100+ devices, with zero errors.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap" style="max-width:1100px">
+      <video
+        class="cs-video"
+        src="/work/auction/live-auction-demo.mp4"
+        poster="/work/auction/video-poster.jpg"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+        preload="metadata"
+        aria-label="One-minute demo of the live auction app"></video>
+      <p class="muted cs-note">Shown with sample teams and players. The real tournament's players and names are kept private.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid grid--4 cs-stats">
+      {stats.map(([n, l]) => (
+        <div>
+          <div class="stat">{n}</div>
+          <p class="muted">{l}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section section--sage">
+    <div class="wrap" style="max-width:860px">
+      <span class="kicker">The challenge</span>
+      <h2>Fast decisions need the right numbers, live</h2>
+      <p class="lead">
+        In a player auction everything moves fast. Team owners need the right information at the moment they bid: who is up, how they have
+        played, their own purse and how much they can still spend. The audience wants a show worth watching. The organisers have to keep
+        every price, team assignment and purse correct while it all happens.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">What we built</span>
+        <h2>Three screens, one live auction</h2>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <span class="num">01 · Projector</span>
+          <h3>A show the room follows</h3>
+          <p class="muted">Random tier and player draws, each player's photo and recent stats, the live bid and a big SOLD moment, with every team's purse on screen.</p>
+        </article>
+        <article class="card">
+          <span class="num">02 · Owner phones</span>
+          <h3>Each owner's numbers, live</h3>
+          <p class="muted">Their squad, purse left, maximum bid and every sale, updating on their own phone within a second.</p>
+        </article>
+        <article class="card">
+          <span class="num">03 · Organiser panel</span>
+          <h3>One tap per bid</h3>
+          <p class="muted">Bids, sold, unsold, undo and a team check. Purse limits, bid steps and one-player-per-tier rules are built in, so a wrong bid can't go through.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap cs-shots">
+      <figure class="cs-wide">
+        <img src="/work/auction/projector-bidding.webp" width="1600" height="900" loading="lazy" alt="Projector screen during live bidding: player photo, stats, current bid and each team's purse" />
+        <figcaption>Projector: live bid with stats and purses</figcaption>
+      </figure>
+      <figure>
+        <img src="/work/auction/owner-phone.webp" width="585" height="1266" loading="lazy" alt="Owner's phone view with purse left, maximum bid, the player on the block and the team's squad" />
+        <figcaption>Owner phone</figcaption>
+      </figure>
+      <figure>
+        <img src="/work/auction/organiser-panel.webp" width="1040" height="900" loading="lazy" alt="Organiser panel with one-tap team bid buttons, tier status and sell controls" />
+        <figcaption>Organiser panel</figcaption>
+      </figure>
+      <figure class="cs-wide">
+        <img src="/work/auction/final-squads.webp" width="1600" height="900" loading="lazy" alt="Auction complete screen showing all four final squads with prices, money spent and purse left" />
+        <figcaption>Final squads, ready the moment the last player is sold</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--sage">
+    <div class="wrap" style="max-width:860px">
+      <span class="kicker">The result</span>
+      <h2>Built and tested in under a week, run live without a hitch</h2>
+      <ul class="ticks">
+        <li>All 48 players sold in 92 minutes, with every price and team assignment correct.</li>
+        <li>100+ phones, laptops and the projector followed the auction live, with no errors or slowdowns.</li>
+        <li>Final squads image shared to the players' group straight after the auction.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--forest">
+    <div class="wrap cta-band">
+      <div>
+        <span class="kicker">Your next step</span>
+        <h2>Running a league, tournament or event auction?</h2>
+        <p class="lead" style="margin:0">We can set up a live auction app with your teams, players, rules and branding.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn--sand" href={wa} target="_blank" rel="noopener"><span class="dot" aria-hidden="true"></span>Chat on WhatsApp</a>
+        <a class="btn btn--light" href="/contact">Contact us</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .cs-video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #1f3d33; display: block; box-shadow: 0 20px 50px rgba(31, 61, 51, 0.18); }
+  .cs-note { font-size: 14px; margin-top: 10px; }
+  .cs-stats { text-align: left; }
+  .cs-shots { display: grid; gap: 24px; grid-template-columns: 1fr; }
+  @media (min-width: 800px) { .cs-shots { grid-template-columns: 1fr 1.6fr; } .cs-wide { grid-column: 1 / -1; } }
+  .cs-shots figure { margin: 0; }
+  .cs-shots img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .cs-shots figure:not(.cs-wide) img { max-height: 620px; object-fit: contain; background: #2a0a12; }
+  .cs-shots figcaption { font-size: 14px; color: var(--moss); margin-top: 8px; }
+</style>
