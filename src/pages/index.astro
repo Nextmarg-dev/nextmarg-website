@@ -132,6 +132,24 @@ const webSiteSchema = {
     </div>
   </section>
 
+  <section class="section section--sage">
+    <div class="wrap feature-work">
+      <a class="fw-media" href="/work/live-auction-app" aria-label="Watch the live auction app case study">
+        <img src="/work/auction/video-poster.jpg" width="1280" height="720" loading="lazy" alt="Live player auction app on a projector: player photo, stats and the current bid" />
+        <span class="fw-play" aria-hidden="true">▶</span>
+      </a>
+      <div>
+        <span class="kicker">Recent work · Web app</span>
+        <h2>A live auction app that ran without a hitch</h2>
+        <p class="lead">
+          Projector, owner phones and organiser panel in sync for a cricket tournament's player auction: 48 players sold in 92 minutes,
+          followed live on 100+ devices, with zero errors.
+        </p>
+        <div class="actions"><a class="btn" href="/work/live-auction-app"><span class="dot" aria-hidden="true"></span>See the case study</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--forest">
     <div class="wrap">
       <div class="section-head">
@@ -197,3 +215,14 @@ const webSiteSchema = {
 
   <CtaBand />
 </Base>
+
+<style>
+  .feature-work { display: grid; gap: 32px; align-items: center; }
+  @media (min-width: 900px) { .feature-work { grid-template-columns: 1.15fr 1fr; gap: 56px; } }
+  .fw-media { position: relative; display: block; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px rgba(31, 61, 51, 0.18); }
+  .fw-media img { width: 100%; height: auto; display: block; transition: transform 0.4s ease; }
+  .fw-media:hover img { transform: scale(1.02); }
+  .fw-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; border-radius: 50%;
+    background: rgba(246, 242, 234, 0.92); color: var(--forest); display: grid; place-items: center; font-size: 26px; padding-left: 5px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); }
+</style>
