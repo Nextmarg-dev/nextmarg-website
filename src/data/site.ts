@@ -28,7 +28,7 @@ export const site = {
   // Profiles that confirm this is the same business (used in schema "sameAs").
   linkedinCompany: 'https://www.linkedin.com/company/nextmarg',
   linkedinFounder: '',
-  instagram: '',
+  instagram: 'https://www.instagram.com/nextmarg.digital/',
   x: '',
   googleBusinessProfile: 'https://g.page/r/CTOUfwWm807WEBM',
   // Direct "write a review" link for the Google Business Profile, to share with happy clients.
