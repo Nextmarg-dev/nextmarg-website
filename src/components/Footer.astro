@@ -39,6 +39,8 @@ const year = new Date().getFullYear();
           <li><a href={`tel:${site.phoneHref}`}>{site.phone}</a></li>
           <li><a href={whatsappLink} target="_blank" rel="noopener">WhatsApp</a></li>
           {site.googleBusinessProfile && <li><a href={site.googleBusinessProfile} target="_blank" rel="noopener">Find us on Google</a></li>}
+          {site.linkedinCompany && <li><a href={site.linkedinCompany} target="_blank" rel="noopener">LinkedIn</a></li>}
+          {site.instagram && <li><a href={site.instagram} target="_blank" rel="noopener">Instagram</a></li>}
           <li style="color:rgba(246,242,234,.7)">{site.city}, {site.region}, India</li>
         </ul>
       </div>
