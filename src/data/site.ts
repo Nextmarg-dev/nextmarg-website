@@ -26,7 +26,7 @@ export const site = {
   postalCode: '',
   hours: 'Monday to Saturday, 10am to 7pm IST',
   // Profiles that confirm this is the same business (used in schema "sameAs").
-  linkedinCompany: '',
+  linkedinCompany: 'https://www.linkedin.com/company/nextmarg',
   linkedinFounder: '',
   instagram: '',
   x: '',
